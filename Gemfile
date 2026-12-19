@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 gemspec
 
-gem "debug",               "~> 1.12.0"
+gem "debug",               "~> 1.13.0"
 gem "rake",                "~> 13.4.0"
 gem "rspec",               "~> 3.13.0"
 gem "rubocop",             "~> 1.93.0"
